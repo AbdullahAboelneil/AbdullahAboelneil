@@ -1,16 +1,15 @@
-## Hi there 👋
+# Abdullah Aboelneil
 
-<!--
-**AbdullahAboelneil/AbdullahAboelneil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a software engineer and founder building full-stack applications, integrations, and AI-powered products. I work from initial requirements through implementation, testing, and delivery.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **EasyLearnIO** — Founded and built a learning platform with SCORM delivery, learner tracking, and AI-assisted course authoring. Its authoring workflow uses structured outputs, validation, and a background pipeline for lessons, quizzes, translations, and media.
+- **Enterprise software and integrations** — Built an employee portal and performance management system used by more than 3,000 employees, along with reporting tools and integrations across HR and identity systems.
+- **Research and data** — Built Power BI reporting and QGIS maps using survey and census data at the University of New Brunswick.
+
+## Technologies
+
+TypeScript, JavaScript, React, Node.js, Python, SQL, PostgreSQL, REST APIs, Microsoft Azure, Google Cloud Platform (GCP), Docker, and CI/CD.
+
+[Portfolio](https://www.abdullahaboelneil.com) · [LinkedIn](https://www.linkedin.com/in/abdullahaboelneil/)
